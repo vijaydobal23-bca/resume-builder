@@ -78,8 +78,7 @@ const resumeSchema = new mongoose.Schema<IResume>({
     type:[String]
   }
 
-});
-
+}, { timestamps: true });
 
 const resumeModel = mongoose.models.resume || mongoose.model("resume", resumeSchema);
 export default resumeModel;

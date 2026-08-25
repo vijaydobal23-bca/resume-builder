@@ -23,7 +23,8 @@ export async function POST(req:NextRequest){
 
     return NextResponse.json({
       success:true,
-      message:"Resume created sucessfully"
+      message:"Resume created sucessfully",
+      data:{ resume: newResume }
     },{
       status:201
     })
